@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Signup UI</title>
+         <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="mdb.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+<style>
+body{
+    background:#f2f2f2;
+    background-image: linear-gradient(to right top, #386e55, #1e7b71, #008791, #0091b2, #3298cf, #4197dd, #5c93e8, #7c8eef, #7884f4, #7679f8, #786dfa, #7c5ffb);
+}
+
+.main-box{
+    width:750px;
+    margin:80px auto;
+    display:flex;
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+.left{
+    width:50%;
+    background:#f5f5f5;
+    padding:30px;
+    text-align:center;
+}
+
+.right{
+    width:50%;
+    background:url("sky.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    padding:40px;
+    text-align:center;
+}
+
+           .signup-btn{
+    background:#28a745;
+     border-radius:25px;
+    padding:8px 30px;
+    color:white;
+    border:none;
+}
+
+             .right button{
+    width:85%;
+    margin:10px auto;
+    display:block;
+    font-weight:bold;
+                border-radius:25px;}
+</style>
+</head>
+<body>
+
+              <div class="main-box">
+
+                       <div class="left">
+
+                   <i class="bi bi-person-fill" style="font-size:35px;"></i>
+                           <h2>SignUp</h2>
+
+<div class="input-group mb-2">
+                      <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+                     <input type="text" class="form-control" placeholder="Enter Your Full Name">
+</div>
+
+<div class="input-group mb-2">
+                      <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+                       <input type="email" class="form-control" placeholder="Enter Email">
+</div>
+
+                            <div class="input-group mb-2">
+                             <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+                             <input type="password" class="form-control" placeholder="Enter Password">
+</div>
+
+<div class="input-group mb-3">
+                              <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+                              <input type="password" class="form-control" placeholder="Confirm Password">
+</div>
+
+                         <button class="signup-btn">SIGNUP</button>
+
+</div>
+
+        <div class="right">
+
+                   <h3 class="mt-3">Sign In with<br> Social Media</h3>
+
+                    <button class="btn btn-primary mt-4">
+                    <i class="bi bi-facebook me-2"></i> SIGNIN WITH FACEBOOK
+                  </button>
+
+                <button class="btn btn-warning">
+                <i class="bi bi-instagram me-2"></i> SIGNIN WITH INSTAGRAM
+           </button>
+
+           <button class="btn btn-danger">
+            <i class="bi bi-google me-2"></i> SIGNIN WITH GOOGLE
+           </button>
+
+</div>
+
+</div>
+      <script src="jquery.js"></script>
+  <script src="popper.js"></script>
+     <script src="bootstrap.js"></script>
+   <script src="mdb.js"></script>
+
+</body>
+</html>
